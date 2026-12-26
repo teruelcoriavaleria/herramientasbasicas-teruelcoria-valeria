@@ -13,7 +13,7 @@ Analizar la evolución de los precios de cierre y el volumen de operaciones de l
 
 * [PreciosAccionesS&P500.csv](PreciosAccionesS&P500.csv): dataset original con el historial de precios y volumen del S&P 500 (2014–2017).
 
-* [TRABAJO_PRACTICO_FINAL_TERUEL_CORIA_VALERIA.ipynb](TRABAJO%20PR%C3%81CTICO%20FINAL%20TERUEL%20CORIA%20VALERIA.ipynb): cuaderno de Colab con definición de KPIs, auditoría y limpieza de datos, visualizaciones y conclusiones.
+* [TRABAJO_INTEGRADOR_FINAL_TERUEL_CORIA_VALERIA.ipynb](TRABAJO_INTEGRADOR_FINAL_TERUEL_CORIA_VALERIA.ipynb): cuaderno de Colab con definición de KPIs, auditoría y limpieza de datos, visualizaciones y conclusiones.
 
 ## Hallazgos principales
 
